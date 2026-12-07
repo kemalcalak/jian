@@ -2,7 +2,7 @@
 //!
 //! Each document can own its table ([`ImageThumbs`]); one table is active for
 //! paint and for the free functions below ([`set_active`]). See
-//! [`registry`] for why multi-document hosts keep them apart.
+//! `registry` for why multi-document hosts keep them apart.
 //!
 //! Entries are keyed directly by the stable paint id and own compact encoded
 //! JPEG bytes behind an [`Arc`]. The 4 KiB limit is enforced both for runtime
